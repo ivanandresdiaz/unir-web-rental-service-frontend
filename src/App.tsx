@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import { Toaster } from 'sonner'
 import { Layout } from '@/components/layout/Layout'
 import { HomePage } from '@/pages/HomePage'
@@ -10,7 +10,7 @@ import { NotFoundPage } from '@/pages/NotFoundPage'
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Toaster richColors position="top-right" />
       <Routes>
         <Route element={<Layout />}>
@@ -22,7 +22,7 @@ function App() {
         </Route>
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
